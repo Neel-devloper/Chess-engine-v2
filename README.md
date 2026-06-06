@@ -35,7 +35,7 @@ The engine uses a comprehensive static evaluation function (`static_eval.py`) th
 
 ### Graphical Interface
 
-The Pygame viewer (`chess_pygame_viewer.py`) provides:
+The Pygame viewer (`main.py`) provides:
 
 - Visual chess board with piece images
 - Click-to-move interface
@@ -85,10 +85,10 @@ The Pygame viewer (`chess_pygame_viewer.py`) provides:
 Run the Pygame viewer to play against the engine:
 
 ```bash
-python chess_pygame_viewer.py
+python main.py
 ```
 
-The engine will automatically play as Black when it's Black's turn. You can adjust the search depth in the `chess_pygame_viewer.py` file (line 446).
+The engine will automatically play as Black when it's Black's turn. You can adjust the search depth in the `main.py` file (line 446).
 
 ### Programmatic Usage
 
@@ -129,7 +129,7 @@ This will play a game where White makes random moves and Black uses the engine.
 NV chess engine V2/
 ├── NV_chess_engine_V2.py      # Main chess engine with search algorithms
 ├── static_eval.py              # Static position evaluation function
-├── chess_pygame_viewer.py      # Pygame graphical interface
+├── main.py      # Pygame graphical interface
 ├── test_engine.py              # Test script
 ├── *.png                       # Chess piece images
 └── README.md                   # This file
@@ -145,7 +145,7 @@ The search depth controls how many moves ahead the engine looks. Higher depth = 
 - **Quick games**: 3-4 moves
 - **Stronger play**: 6-8 moves (may be slow)
 
-Modify the `depth` parameter in `get_best_move()` calls or in `chess_pygame_viewer.py`.
+Modify the `depth` parameter in `get_best_move()` calls or in `main.py`.
 
 ### Iterative Deepening
 
